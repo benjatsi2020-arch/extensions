@@ -109,6 +109,8 @@
   "bentsi20/ble",
   "bentsi20/gps",
   "bentsi20/startfiles",
+  "bentsi20/mapas",
+  "bentsi20/informacion",
   "Lily/McUtils" // McUtils should always be the last item.
 ]
 
